@@ -1,0 +1,30 @@
+Package: demo-root
+Version: 1.0-1
+Architecture: amd64
+Pre-Depends: lib-alpha (>= 1.0)
+Depends: lib-beta (= 2.0) |
+ lib-gamma, virtual-api
+Recommends: soft-extra
+Description: Example root
+
+Package: demo-root
+Version: 2.0
+Architecture: amd64
+Depends: lib-gamma
+
+Package: lib-alpha
+Version: 1.0~rc1
+Architecture: amd64
+
+Package: lib-alpha
+Version: 1.2
+Architecture: amd64
+Depends: demo-root (= 1.0-1)
+
+Package: lib-beta
+Version: 2.0
+Architecture: amd64
+
+Package: lib-gamma
+Version: 2.0
+Architecture: amd64
